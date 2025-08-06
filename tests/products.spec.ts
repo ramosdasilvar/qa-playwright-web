@@ -19,6 +19,5 @@ test('all product names names begin with "Sauce Labs', async ( { page } ) => {
       await expect(item.slice(0, 10)).toBe('Sauce Labs');
     }
 
-    await page.pause();
   })
 });
